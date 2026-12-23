@@ -214,7 +214,7 @@ a.type:hover { text-decoration: underline; }
 .pied { border-top: 1px solid var(--encre); margin-top: 2rem; }
 .pied .cadre { padding-top: 2rem; padding-bottom: 2.5rem; display: grid; gap: 1.25rem; }
 .pied p { margin: 0; max-width: 70ch; font-size: .9375rem; }
-.logo img { display: block; width: 150px; height: auto; }
+.logo img { display: block; width: 200px; height: auto; }
 
 @media (max-width: 34rem) {
   .ev { grid-template-columns: 3.7rem 1fr; gap: .6rem; }
